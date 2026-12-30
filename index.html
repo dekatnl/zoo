@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<link rel="icon" href="data:,">
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Zoo Country">
@@ -343,7 +344,7 @@ for(let [x,y,d,a,k] of [[62,117,1,1,1.49],[176,116,-1,0,1.45],[135,125,-1,0,.81]
 for(let i=0;i<140;i++){let x=rand()*240,y=132+rand()*10-15*Math.pow(Math.abs(x-120)/120,4);let h=rand()*11;poly(['#104236','#2a6641','#83a539'][i%3],x-5,y+7,x-5,y-h,x,y,x+5,y-h*.55,x+6,y+9);if(i%6===0)rect(x,y-5,3,3,'#ffc549')}
 const icon=document.createElement('canvas');icon.width=icon.height=180;
 let ic=icon.getContext('2d');ic.imageSmoothingEnabled=false;ic.drawImage(sky,49,24,64,64,0,0,180,180);
-for(let l of document.querySelectorAll('link[rel$=icon]'))l.href=icon.toDataURL();
+for(let l of document.querySelectorAll('link[rel=icon]'))l.href=icon.toDataURL();
 document.addEventListener('dblclick',e=>{if(!e.target.closest('input,textarea,select'))e.preventDefault()},{capture:true,passive:false});
 let last=0;
 document.addEventListener('touchend',e=>{
